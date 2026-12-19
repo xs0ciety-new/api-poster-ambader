@@ -1,4 +1,4 @@
-FROM node:18-bookworm-slim
+FROM node:20-bookworm-slim
 
 # Native libraries required by node-canvas
 RUN apt-get update && apt-get install -y --no-install-recommends \

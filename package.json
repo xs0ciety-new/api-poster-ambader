@@ -1,0 +1,16 @@
+{
+  "name": "poster-api",
+  "version": "1.0.0",
+  "description": "API backend untuk generate poster/kartu lagu (judul + artis + cover + potongan lirik) jadi gambar PNG, pakai node-canvas.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "canvas": "^2.11.2",
+    "express": "^4.22.3",
+    "sharp": "^0.35.6"
+  }
+}

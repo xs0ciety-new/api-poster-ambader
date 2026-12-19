@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ambader-poster-api
+    runtime: docker
+    plan: free
+    region: singapore
+    autoDeploy: true
+    healthCheckPath: /api/poster/options
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
